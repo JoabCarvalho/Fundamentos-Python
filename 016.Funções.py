@@ -49,7 +49,7 @@ saudacaoPersonalizada(pessoa)
 saudacaoPersonalizada(pessoa, 'Seja bem-vindo(a)')
 
 # Usa uma mensagem mais extensa passada explicitamente.
-saudacaoPersonalizada(pessoa, 'Olá, seja bem-vindo(a) ao curso de Python!')
+saudacaoPersonalizada(pessoa, 'Olá, seja bem-vindo(a) ao curso de Python')
 
 # Os argumentos são posicionais: o texto longo é usado como nome e pessoa é usada como mensagem.
-saudacaoPersonalizada(pessoa, 'Olá, seja bem-vindo(a) ao curso de Python! Aproveite o aprendizado!')
+saudacaoPersonalizada(pessoa, 'Olá, seja bem-vindo(a) ao curso de Python! Aproveite o aprendizado')
