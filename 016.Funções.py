@@ -38,3 +38,9 @@ print("\n")
 pessoa = input("\nDigite o nome de uma pessoa: ")
 # Neste caso, a mensagem "Olá" é usada como valor padrão.
 saudacaoPersonalizada(pessoa)
+
+saudacaoPersonalizada(pessoa, 'Seja bem-vindo(a)')
+
+saudacaoPersonalizada(pessoa, 'Olá, seja bem-vindo(a) ao curso de Python!')
+
+saudacaoPersonalizada('Olá, seja bem-vindo(a) ao curso de Python! Aproveite o aprendizado!', pessoa)
